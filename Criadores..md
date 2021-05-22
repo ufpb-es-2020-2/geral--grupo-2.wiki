@@ -1,4 +1,0 @@
-### Quem foram os criadores e quando surgiu?
-
-O carioca Stelleo Tolda conheceu o argentino Marcos Galperin na universidade de Stanford, nos Estados Unidos, quando estudava Engenharia Mecânica. Anos depois, quando Tolda trabalhava no banco de investimentos Lehman Brothers nos EUA, reencontrou Galperin, que lhe apresentou a ideia de um site de compra e venda.
-Assim, em 1999, o Mercado Livre nasceu na Argentina e quase simultaneamente no Brasil. Tolda foi responsável pelo início da operação brasileira da empresa e esteve no cargo de diretor geral no Brasil até 2010. A partir de então, assumiu como vice-presidente (COO) da empresa, respondendo pelas operações de toda a América Latina. Tolda conversou com o Jornal de Negócios sobre os bastidores da empresa.
