@@ -22,6 +22,8 @@ Assim, em 1999, o Mercado Livre nasceu na Argentina e quase simultaneamente no B
 
 > > ### Curiosidade:
 
+**(15 de Outubro de 2018)**
+
 O Mercado Livre, companhia líder na oferta de tecnologia para o comércio eletrônico na América Latina, foi reconhecido pelo Great Place to Work (GPTW) como uma das melhores empresas para se trabalhar no mundo. A companhia obteve a sétima colocação entre sete mil empresas analisadas, segundo ranking publicado pela Fortune.
 
 ![](https://s3.amazonaws.com/mercado-ideas/wp-content/uploads/sites/6/2018/07/17145321/mai05-MercadoLivre_Premio_Empreendedorismo_1.png)
